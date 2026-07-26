@@ -7,7 +7,7 @@
 
 ---
 
--  building a Tetris variant right now.
+-  building a resource tracking app right now.
 -  building a chess engine too but currently on pause.
 -  made **Code Notes**, a Firefox extension for CP note-taking.
 -  grinding competitive programming on Codeforces.
