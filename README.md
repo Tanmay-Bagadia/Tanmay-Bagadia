@@ -7,4 +7,4 @@ Focused on Systems, Backend, C++, and AI infrastructure.
 - **[Engram](https://github.com/Tanmay-Bagadia/Engram)** — FalkorDB-backed knowledge graph web app (FastAPI + Next.js).
 - **[code-notes-ext](https://github.com/Tanmay-Bagadia/code-notes-ext)** — Browser extension for competitive programming note-taking with live Markdown preview, Mermaid diagrams, and local filesystem sync.
 
-[LinkedIn](https://www.linkedin.com/in/tanmay-bagadia-7aabba377/) · [GitHub](https://github.com/Tanmay-Bagadia) · [Email](mailto:tanmaybagadiastud1@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/tanmay-bagadia/) · [GitHub](https://github.com/Tanmay-Bagadia) · [Email](mailto:tanmaybagadiastud1@gmail.com)
